@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mr. Goruwala Agro | Premium Qurbani Cows</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">🐄</span>
+      <div>
+        <h1>Mr. Goruwala Agro</h1>
+        <p>Premium Qurbani Cattle</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#cattle">Our Cattle</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#cattle" class="nav-cta">Book Now</a>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-badge">🌙 Eid ul-Adha 2025</div>
+    <h1 class="hero-title">Premium <span>Qurbani</span><br/>Cows & Bulls</h1>
+    <p class="hero-sub">Healthy, farm-raised cattle — hand-picked for your Qurbani. Delivered across Bangladesh.</p>
+    <div class="hero-buttons">
+      <a href="#cattle" class="btn-primary">Browse Cattle</a>
+      <a href="https://wa.me/8801XXXXXXXXX" class="btn-whatsapp" target="_blank">💬 WhatsApp Us</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span>500+</span><p>Happy Families</p></div>
+      <div class="stat"><span>100%</span><p>Healthy Cattle</p></div>
+      <div class="stat"><span>10+</span><p>Years Experience</p></div>
+    </div>
+  </section>
+
+  <!-- CATTLE LISTINGS -->
+  <section class="cattle-section" id="cattle">
+    <div class="section-header">
+      <h2>Our Qurbani Cattle</h2>
+      <p>All cattle are vet-checked, vaccinated & ready for Qurbani</p>
+    </div>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="small">Small (Up to 10 মণ)</button>
+      <button class="filter-btn" data-filter="medium">Medium (10–20 মণ)</button>
+      <button class="filter-btn" data-filter="large">Large (20+ মণ)</button>
+    </div>
+
+    <!-- CATTLE CARDS -->
+    <div class="cattle-grid" id="cattle-grid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us" id="why-us">
+    <div class="section-header">
+      <h2>Why Choose Mr. Goruwala?</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🩺</div>
+        <h3>Vet Certified</h3>
+        <p>Every animal is checked by a licensed veterinarian before sale.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌿</div>
+        <h3>Farm Raised</h3>
+        <p>Grass-fed, free-range cattle from our own farm in Bangladesh.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🚚</div>
+        <h3>Home Delivery</h3>
+        <p>Safe and secure delivery to your doorstep before Eid.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💳</div>
+        <h3>Easy Payment</h3>
+        <p>bKash, Nagad, bank transfer or cash — your choice.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📸</div>
+        <h3>Live Video Call</h3>
+        <p>Book a video call to inspect your animal before buying.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>Trusted Since 2015</h3>
+        <p>Serving hundreds of families every Eid for 10+ years.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p>Book your Qurbani cow today before stock runs out!</p>
+        <div class="contact-item">📞 <span>+880 1XXX-XXXXXX</span></div>
+        <div class="contact-item">📍 <span>Dhaka, Bangladesh</span></div>
+        <div class="contact-item">🕐 <span>Open: 8AM – 9PM Daily</span></div>
+        <a href="https://wa.me/8801XXXXXXXXX" class="btn-whatsapp big-wa" target="_blank">
+          💬 Chat on WhatsApp
+        </a>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <h3>Send a Message</h3>
+        <input type="text" placeholder="Your Name" id="name" required />
+        <input type="tel" placeholder="Phone Number" id="phone" required />
+        <select id="interest">
+          <option value="">I'm interested in...</option>
+          <option value="small">Small Cow (Up to 10 মণ)</option>
+          <option value="medium">Medium Cow (10–20 মণ)</option>
+          <option value="large">Large Bull (20+ মণ)</option>
+        </select>
+        <textarea placeholder="Any questions or requests?" id="message" rows="4"></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p class="form-success" id="form-success">✅ Message sent! We'll contact you soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">🐄 Mr. Goruwala Agro</div>
+    <p>Premium Qurbani Cattle | Bangladesh</p>
+    <p class="footer-copy">© 2025 Mr. Goruwala Agro. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
