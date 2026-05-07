@@ -1,106 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Mr. Goruwala Agro | Premium Qurbani Cows</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <title>MR Goruwala Agro | Premium Qurbani Cattle</title>
+  <meta name="description" content="Premium Qurbani cattle farm in Purbachal, Narayanganj. Healthy, vet-checked cows & bulls. Call for price. Delivery available across Dhaka & nearby districts."/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 </head>
 <body>
 
   <!-- NAVBAR -->
-  <nav class="navbar">
+  <nav class="navbar" id="navbar">
     <div class="nav-logo">
-      <span class="logo-icon">🐄</span>
-      <div>
-        <h1>Mr. Goruwala Agro</h1>
-        <p>Premium Qurbani Cattle</p>
+      <img src="logo.png" alt="MR Goruwala Agro Logo" class="logo-img" onerror="this.style.display='none'"/>
+      <div class="logo-text">
+        <span class="logo-main">MR Goruwala</span>
+        <span class="logo-sub">AGRO</span>
       </div>
     </div>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       <li><a href="#home">Home</a></li>
       <li><a href="#cattle">Our Cattle</a></li>
       <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#location">Location</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="#cattle" class="nav-cta">Book Now</a>
+    <a href="tel:01859534208" class="nav-cta">📞 Call Now</a>
     <button class="hamburger" id="hamburger">&#9776;</button>
   </nav>
 
   <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero-badge">🌙 Eid ul-Adha 2025</div>
-    <h1 class="hero-title">Premium <span>Qurbani</span><br/>Cows & Bulls</h1>
-    <p class="hero-sub">Healthy, farm-raised cattle — hand-picked for your Qurbani. Delivered across Bangladesh.</p>
-    <div class="hero-buttons">
-      <a href="#cattle" class="btn-primary">Browse Cattle</a>
-      <a href="https://wa.me/8801XXXXXXXXX" class="btn-whatsapp" target="_blank">💬 WhatsApp Us</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><span>500+</span><p>Happy Families</p></div>
-      <div class="stat"><span>100%</span><p>Healthy Cattle</p></div>
-      <div class="stat"><span>10+</span><p>Years Experience</p></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🌙 Qurbani Cattle • Year Round</div>
+      <h1 class="hero-title">Premium <em>Qurbani</em><br/>Cattle Farm</h1>
+      <p class="hero-sub">Healthy, farm-raised cows & bulls — vet certified & ready for Qurbani. Located in Purbachal, Narayanganj. Delivery across Dhaka & nearby districts.</p>
+      <div class="hero-buttons">
+        <a href="#cattle" class="btn-primary">🐄 See Our Cattle</a>
+        <a href="https://wa.me/8801859534208" class="btn-whatsapp" target="_blank">💬 WhatsApp</a>
+        <a href="https://www.facebook.com/profile.php?id=61550912618715" class="btn-fb" target="_blank">📘 Facebook</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>15+</span><p>Cattle Available</p></div>
+        <div class="stat"><span>575+</span><p>Facebook Followers</p></div>
+        <div class="stat"><span>100%</span><p>Vet Checked</p></div>
+        <div class="stat"><span>Dhaka</span><p>Delivery Available</p></div>
+      </div>
     </div>
   </section>
 
-  <!-- CATTLE LISTINGS -->
+  <!-- CATTLE SECTION -->
   <section class="cattle-section" id="cattle">
     <div class="section-header">
-      <h2>Our Qurbani Cattle</h2>
-      <p>All cattle are vet-checked, vaccinated & ready for Qurbani</p>
+      <p class="section-label">OUR STOCK</p>
+      <h2>Available Cattle</h2>
+      <p class="section-sub">All cattle are vet-checked & vaccinated. <strong>Call or WhatsApp for pricing.</strong></p>
     </div>
 
-    <!-- FILTER BUTTONS -->
     <div class="filters">
       <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="small">Small (Up to 10 মণ)</button>
-      <button class="filter-btn" data-filter="medium">Medium (10–20 মণ)</button>
-      <button class="filter-btn" data-filter="large">Large (20+ মণ)</button>
+      <button class="filter-btn" data-filter="small">Small</button>
+      <button class="filter-btn" data-filter="medium">Medium</button>
+      <button class="filter-btn" data-filter="large">Large</button>
+      <button class="filter-btn" data-filter="goat">Goat</button>
     </div>
 
-    <!-- CATTLE CARDS -->
-    <div class="cattle-grid" id="cattle-grid">
-      <!-- Cards injected by JS -->
-    </div>
+    <div class="cattle-grid" id="cattle-grid"></div>
   </section>
 
   <!-- WHY US -->
   <section class="why-us" id="why-us">
-    <div class="section-header">
-      <h2>Why Choose Mr. Goruwala?</h2>
+    <div class="section-header light">
+      <p class="section-label">OUR PROMISE</p>
+      <h2>Why Choose MR Goruwala?</h2>
     </div>
     <div class="features-grid">
       <div class="feature-card">
         <div class="feature-icon">🩺</div>
         <h3>Vet Certified</h3>
-        <p>Every animal is checked by a licensed veterinarian before sale.</p>
+        <p>Every animal is examined by a licensed veterinarian. Vaccinated & healthy.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🌿</div>
-        <h3>Farm Raised</h3>
-        <p>Grass-fed, free-range cattle from our own farm in Bangladesh.</p>
+        <h3>Urban Farm</h3>
+        <p>Located in Purbachal — clean, open farm environment beside 300ft road.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🚚</div>
-        <h3>Home Delivery</h3>
-        <p>Safe and secure delivery to your doorstep before Eid.</p>
+        <h3>Delivery Service</h3>
+        <p>Safe delivery to your home across Dhaka & nearby districts. Charges apply.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">💳</div>
-        <h3>Easy Payment</h3>
-        <p>bKash, Nagad, bank transfer or cash — your choice.</p>
+        <h3>Flexible Payment</h3>
+        <p>Pay via bKash, Nagad, Bank Transfer or Cash — whatever suits you.</p>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">📸</div>
-        <h3>Live Video Call</h3>
-        <p>Book a video call to inspect your animal before buying.</p>
+        <div class="feature-icon">📹</div>
+        <h3>Video Call Tour</h3>
+        <p>Can't visit? Book a live video call to inspect your animal before buying.</p>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">🤝</div>
-        <h3>Trusted Since 2015</h3>
-        <p>Serving hundreds of families every Eid for 10+ years.</p>
+        <div class="feature-icon">📍</div>
+        <h3>Easy to Find</h3>
+        <p>Road-302, Sector-9, Purbachal. Beside the famous 300ft road. Easy access.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="location-section" id="location">
+    <div class="section-header">
+      <p class="section-label">FIND US</p>
+      <h2>Our Location</h2>
+      <p class="section-sub">Road-302, Sector-9, Purbachal (Beside 300ft road), Narayanganj, Bangladesh</p>
+    </div>
+    <div class="map-container">
+      <iframe
+        src="https://maps.google.com/maps?q=23.838583,90.512389&z=16&output=embed"
+        width="100%" height="400" style="border:0; border-radius:16px;"
+        allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+    <div class="location-actions">
+      <a href="https://maps.google.com/?q=23.838583,90.512389" target="_blank" class="btn-primary">📍 Open in Google Maps</a>
     </div>
   </section>
 
@@ -108,37 +133,93 @@
   <section class="contact-section" id="contact">
     <div class="contact-inner">
       <div class="contact-info">
-        <h2>Get In Touch</h2>
-        <p>Book your Qurbani cow today before stock runs out!</p>
-        <div class="contact-item">📞 <span>+880 1XXX-XXXXXX</span></div>
-        <div class="contact-item">📍 <span>Dhaka, Bangladesh</span></div>
-        <div class="contact-item">🕐 <span>Open: 8AM – 9PM Daily</span></div>
-        <a href="https://wa.me/8801XXXXXXXXX" class="btn-whatsapp big-wa" target="_blank">
-          💬 Chat on WhatsApp
-        </a>
+        <p class="section-label">GET IN TOUCH</p>
+        <h2>Contact Us</h2>
+        <p>Book your Qurbani cattle today. We're available year round!</p>
+
+        <div class="contact-cards">
+          <a href="tel:01859534208" class="contact-card">
+            <span class="cc-icon">📞</span>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <p>01859-534208</p>
+            </div>
+          </a>
+          <a href="mailto:mrgoruwala@gmail.com" class="contact-card">
+            <span class="cc-icon">📧</span>
+            <div>
+              <strong>Email</strong>
+              <p>mrgoruwala@gmail.com</p>
+            </div>
+          </a>
+          <div class="contact-card">
+            <span class="cc-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>Road-302, Sector-9, Purbachal, Narayanganj</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <span class="cc-icon">🕐</span>
+            <div>
+              <strong>Open Hours</strong>
+              <p>Every day, 8AM – 9PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-buttons">
+          <a href="https://wa.me/8801859534208" target="_blank" class="btn-whatsapp">💬 WhatsApp Us</a>
+          <a href="https://www.facebook.com/profile.php?id=61550912618715" target="_blank" class="btn-fb">📘 Facebook Page</a>
+        </div>
       </div>
+
       <form class="contact-form" id="contact-form">
         <h3>Send a Message</h3>
-        <input type="text" placeholder="Your Name" id="name" required />
-        <input type="tel" placeholder="Phone Number" id="phone" required />
-        <select id="interest">
+        <p>We'll get back to you on WhatsApp!</p>
+        <input type="text" placeholder="Your Name *" id="fname" required/>
+        <input type="tel" placeholder="Your Phone Number *" id="fphone" required/>
+        <select id="finterest">
           <option value="">I'm interested in...</option>
-          <option value="small">Small Cow (Up to 10 মণ)</option>
-          <option value="medium">Medium Cow (10–20 মণ)</option>
-          <option value="large">Large Bull (20+ মণ)</option>
+          <option value="Small cow (up to 10 মণ)">Small Cow (up to 10 মণ)</option>
+          <option value="Medium cow (10-20 মণ)">Medium Cow (10–20 মণ)</option>
+          <option value="Large bull (20+ মণ)">Large Bull (20+ মণ)</option>
+          <option value="Goat">Goat</option>
+          <option value="General inquiry">General Inquiry</option>
         </select>
-        <textarea placeholder="Any questions or requests?" id="message" rows="4"></textarea>
-        <button type="submit" class="btn-primary">Send Message</button>
-        <p class="form-success" id="form-success">✅ Message sent! We'll contact you soon.</p>
+        <textarea placeholder="Your message or questions..." id="fmessage" rows="4"></textarea>
+        <button type="submit" class="btn-primary full-btn">Send via WhatsApp 💬</button>
+        <p class="form-note">* Clicking send will open WhatsApp with your message pre-filled.</p>
       </form>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="footer-logo">🐄 Mr. Goruwala Agro</div>
-    <p>Premium Qurbani Cattle | Bangladesh</p>
-    <p class="footer-copy">© 2025 Mr. Goruwala Agro. All rights reserved.</p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Logo" class="footer-logo-img" onerror="this.style.display='none'"/>
+        <div>
+          <h3>MR Goruwala Agro</h3>
+          <p>Premium Qurbani Cattle • Urban Farm</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#cattle">Cattle</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.facebook.com/profile.php?id=61550912618715" target="_blank">Facebook</a>
+      </div>
+      <div class="footer-contact">
+        <p>📞 01859-534208</p>
+        <p>📧 mrgoruwala@gmail.com</p>
+        <p>📍 Purbachal, Narayanganj</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 MR Goruwala Agro. All rights reserved. | Road-302, Sector-9, Purbachal, Narayanganj, Bangladesh</p>
+    </div>
   </footer>
 
   <script src="app.js"></script>
